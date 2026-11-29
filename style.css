@@ -1,0 +1,176 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+}
+
+header {
+    height: 65px;
+    display: flex;
+    align-items: center;
+    padding: 0 25px;
+    gap: 20px;
+    background: #0f0f0f;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.logo:first-letter {
+    color: red;
+}
+
+header input {
+    width: 45%;
+    padding: 12px;
+    border: 1px solid #444;
+    background: #222;
+    color: white;
+    border-radius: 25px 0 0 25px;
+    margin-left: auto;
+}
+
+header button {
+    padding: 12px 20px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 0 20px 20px 0;
+}
+
+.profile {
+    background: purple;
+    padding: 10px 13px;
+    border-radius: 50%;
+}
+
+.container {
+    display: flex;
+}
+
+aside {
+    width: 210px;
+    padding: 25px 15px;
+    min-height: 100vh;
+}
+
+aside h3 {
+    margin: 15px 10px;
+}
+
+aside p {
+    padding: 13px 10px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+aside p:hover {
+    background: #333;
+}
+
+aside hr {
+    border: 1px solid #333;
+    margin: 15px 0;
+}
+
+main {
+    flex: 1;
+    padding: 20px;
+    min-width: 0;
+}
+
+.categories {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    margin-bottom: 25px;
+}
+
+.categories button {
+    background: #333;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.categories button:first-child {
+    background: white;
+    color: black;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.videos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px 18px;
+}
+
+.video {
+    cursor: pointer;
+}
+
+.video img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.video h3 {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.video p {
+    color: #aaa;
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+@media (max-width: 900px) {
+    .videos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    aside {
+        width: 65px;
+        padding: 15px 5px;
+    }
+
+    aside h3,
+    aside p:not(:first-of-type),
+    aside hr {
+        display: none;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    .videos {
+        grid-template-columns: 1fr;
+    }
+
+    header input {
+        width: 45%;
+    }
+}
